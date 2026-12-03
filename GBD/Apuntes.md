@@ -1,1 +1,1 @@
-[https://linuxcommandlibrary.com/man/harlequin](url)
+https://linuxcommandlibrary.com/man/harlequin
